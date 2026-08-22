@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-  
+# -*- shine_line_bot.py -*-  
 """  
 Online Work USA — Telegram-бот з прийомом заявок.  
 USA Business Setup ($1500) · Personal Tax & Banking ($1299) · Створення сайтів.  
@@ -24,7 +24,7 @@ from telegram.ext import (Application, CommandHandler, CallbackQueryHandler,
 TOKEN = "**8903938508:AAFLtQWTgXG8RiBq0KyaDmsChNeqqQQ3SFs**"  
 ADMIN_ID = 749295829           
 CONTACT = "@helen_s222"  
-INSTAGRAM = "[https://www.instagram.com/alona_soima_](https://www.instagram.com/helen_s222?igsi=NTc4MTIwNjQ2YQ==)"  
+INSTAGRAM =(https://www.instagram.com/helen_s222?igsi=NTc4MTIwNjQ2YQ==)"  
 WEBSITE_USA = "https://digitalcours.site"  
 WEBSITE_EXAMPLE = "https://shinelineclean.netlify.app"  
 WHATSAPP = "https://wa.me/13079982381"  
